@@ -1,0 +1,228 @@
+Adams View model name: Adams_Model
+!
+!-------------------------------- SYSTEM UNITS ---------------------------------
+!
+UNITS/
+, FORCE = NEWTON
+, MASS = KILOGRAM
+, LENGTH = METER
+, TIME = SECOND
+!
+!----------------------------------- PARTS -------------------------------------
+!
+!----------------------------------- Ground ------------------------------------
+!
+!                            adams_view_name='ground'
+PART/3
+, GROUND
+!
+!              adams_view_name='MARKER_Revolute__17_ground_ground'
+MARKER/2
+, PART = 3
+, QP = -0.12312, 0.01087, 0.08
+, REULER = 90D, 90D, 0D
+!
+!          adams_view_name='MARKER_angular_velocity__34_ground_ground'
+MARKER/3
+, PART = 3
+, QP = -0.12312, 0.00319, 0.02926
+, REULER = 90D, 90D, 0D
+!
+!              adams_view_name='MARKER_Revolute__34_ground_ground'
+MARKER/7
+, PART = 3
+, QP = -0.12312, 0.00319, 0.02926
+, REULER = 90D, 90D, 0D
+!
+!                          adams_view_name='MARKER_14'
+MARKER/14
+, PART = 3
+, QP = -0.12312, 0.00319, 0.02926
+, REULER = 270D, 90D, 90D
+!
+!------------------------------------ Part -------------------------------------
+!
+!34
+!                             adams_view_name='_34'
+PART/1
+, MASS = 0.3799853232
+, CM = 9
+, IP = 2.271096979E-04, 1.206849139E-04, 1.206743217E-04
+!
+!            adams_view_name='MARKER_angular_velocity__34_ground__34'
+MARKER/4
+, PART = 1
+, QP = -0.12312, 0.00319, 0.02926
+, REULER = 90D, 90D, 0D
+!
+!                              adams_view_name='cm'
+MARKER/9
+, PART = 1
+, QP = -0.1231194309, 0.0031896182, 0.0292590065
+, REULER = 0D, 93.78142581D, 0D
+!
+!                adams_view_name='MARKER_Revolute__34_ground__34'
+MARKER/10
+, PART = 1
+, QP = -0.12312, 0.00319, 0.02926
+, REULER = 90D, 90D, 0D
+!
+!                          adams_view_name='MARKER_13'
+MARKER/13
+, PART = 1
+, QP = -0.12312, 0.00319, 0.02926
+, REULER = 270D, 90D, 90D
+!
+!                          adams_view_name='MARKER_16'
+MARKER/16
+, PART = 1
+!
+!                        adams_view_name='_____________2'
+GRAPHICS/3
+, EXTERNAL
+, RM = 16
+, FILE = gear_worn.xmt_txt
+, ELEMENT = _____________2
+, FACETING_TOLERANCE = 300.0028
+!
+!------------------------------------ Part -------------------------------------
+!
+!17
+!                             adams_view_name='_17'
+PART/2
+, MASS = 0.0682124702
+, CM = 12
+, IP = 1.235374703E-05, 7.456399921E-06, 7.455399816E-06
+!
+!                adams_view_name='MARKER_Revolute__17_ground__17'
+MARKER/1
+, PART = 2
+, QP = -0.12312, 0.01087, 0.08
+, REULER = 90D, 90D, 0D
+!
+!                              adams_view_name='cm'
+MARKER/12
+, PART = 2
+, QP = -0.1231194309, 0.0108734049, 0.0800049841
+, REULER = 180.0000026D, 11.29471331D, 179.9999975D
+!
+!                          adams_view_name='MARKER_15'
+MARKER/15
+, PART = 2
+!
+!                        adams_view_name='_____________1'
+GRAPHICS/4
+, EXTERNAL
+, RM = 15
+, FILE = gear_worn.xmt_txt
+, ELEMENT = _____________1
+, FACETING_TOLERANCE = 300.0028
+!
+!---------------------------------- CONTACTS -----------------------------------
+!
+!                      adams_view_name='contact__17__34_1'
+CONTACT/1
+, TYPE = SOLID_TO_SOLID
+, IGEOM = 4
+, JGEOM = 3
+, IMPACT
+, STIFFNESS = 1.0E+08
+, DAMPING = 10000
+, DMAX = 1.0E-04
+, EXPONENT = 2.2
+, COULOMB_FRICTION = OFF
+, MU_STATIC = 0.3
+, MU_DYNAMIC = 0.2
+!
+!------------------------------ DYNAMIC GRAPHICS -------------------------------
+!
+!                   adams_view_name='SFORCE_1_force_graphic_1'
+GRAPHICS/5
+, FORCE
+, ETYPE = SFORCE
+, EID = 1
+, EMARKER = 13
+!
+!-------------------------------- CONSTRAINTS ----------------------------------
+!
+!                    adams_view_name='revolute__34_ground_1'
+JOINT/1
+, REVOLUTE
+, I = 10
+, J = 7
+!
+!                    adams_view_name='revolute__17_ground_1'
+JOINT/2
+, REVOLUTE
+, I = 1
+, J = 2
+!
+!                   adams_view_name='revolute__17_ground_1_1'
+MOTION/1
+, ROTATIONAL
+, VELOCITY
+, JOINT = 2
+, FUNCTION = VARVAL(1)
+!
+!----------------------------------- FORCES ------------------------------------
+!
+!                           adams_view_name='SFORCE_1'
+SFORCE/1
+, ROTATIONAL
+, I = 13
+, J = 14
+, ACTIONONLY
+, FUNCTION = STEP(time,0.4,0,0.4001,-70)
+!
+!------------------------------ DATA STRUCTURES --------------------------------
+!
+!                           adams_view_name='jiaosudu'
+VARIABLE/1
+, FUNCTION = 0
+!
+!                             adams_view_name='load'
+VARIABLE/2
+, FUNCTION = TZ(1,2,1)
+!
+!                 adams_view_name='Controls_Plant_1.ctrl_pinput'
+PINPUT/1
+, VARIABLES = 1
+!
+!                 adams_view_name='Controls_Plant_2.ctrl_pinput'
+PINPUT/2
+, VARIABLES = 1
+!
+!                 adams_view_name='Controls_Plant_3.ctrl_pinput'
+PINPUT/3
+, VARIABLES = 1
+!
+!                    adams_view_name='gear_worn.ctrl_pinput'
+PINPUT/4
+, VARIABLES = 1
+!
+!                adams_view_name='Controls_Plant_1.ctrl_poutput'
+POUTPUT/1
+, VARIABLES = 2
+!
+!                adams_view_name='Controls_Plant_2.ctrl_poutput'
+POUTPUT/2
+, VARIABLES = 2
+!
+!                adams_view_name='Controls_Plant_3.ctrl_poutput'
+POUTPUT/3
+, VARIABLES = 2
+!
+!                    adams_view_name='gear_worn.ctrl_poutput'
+POUTPUT/4
+, VARIABLES = 2
+!
+!----------------------------- ANALYSIS SETTINGS -------------------------------
+!
+OUTPUT/
+, REQSAVE
+, GRSAVE
+!
+RESULTS/
+, XRF
+!
+END

@@ -1,0 +1,456 @@
+Adams View model name: PMSM
+!
+!-------------------------------- SYSTEM UNITS ---------------------------------
+!
+UNITS/
+, FORCE = NEWTON
+, MASS = KILOGRAM
+, LENGTH = METER
+, TIME = SECOND
+!
+!----------------------------------- PARTS -------------------------------------
+!
+!----------------------------------- Ground ------------------------------------
+!
+!                            adams_view_name='ground'
+PART/1
+, GROUND
+!
+!                          adams_view_name='MARKER_12'
+MARKER/12
+, PART = 1
+, QP = -0.0805814622, -0.1376686102, 0.0022921325
+, REULER = 270D, 90D, 90D
+!
+!                          adams_view_name='MARKER_15'
+MARKER/15
+, PART = 1
+, QP = -0.1133546692, -0.1489671155, -0.0106335148
+!
+!                          adams_view_name='MARKER_35'
+MARKER/35
+, PART = 1
+, QP = 0, -0.145787501, 0.0350629062
+, REULER = 270D, 90D, 90D
+!
+!                          adams_view_name='MARKER_38'
+MARKER/38
+, PART = 1
+, QP = -0.0305814621, -0.1376686102, 0.0022921325
+, REULER = 270D, 90D, 90D
+!
+!                          adams_view_name='MARKER_43'
+MARKER/43
+, PART = 1
+, QP = 0, -0.1376686102, 0.0022921325
+, REULER = 270D, 90D, 90D
+!
+!                          adams_view_name='MARKER_49'
+MARKER/49
+, PART = 1
+, QP = -0.1720380837, -0.173420357, -0.0344487061
+, REULER = 270D, 90D, 90D
+!
+!                          adams_view_name='MARKER_53'
+MARKER/53
+, PART = 1
+, QP = -0.1720380837, -0.173420357, -0.0344487061
+, REULER = 270D, 90D, 90D
+!
+!------------------------------------ Part -------------------------------------
+!
+!                          adams_view_name='_17_9___1'
+PART/2
+, MASS = 0.1963117169
+, CM = 17
+, IP = 1.675243622E-04, 1.675243622E-04, 7.86252965E-06
+!
+!                           adams_view_name='MARKER_3'
+MARKER/3
+, PART = 2
+, QP = -0.0805814622, -0.1376686102, 0.0022921325
+!
+!                          adams_view_name='MARKER_11'
+MARKER/11
+, PART = 2
+, QP = -0.0805814622, -0.1376686102, 0.0022921325
+, REULER = 270D, 90D, 90D
+!
+!                          adams_view_name='MARKER_13'
+MARKER/13
+, PART = 2
+, QP = -0.0805814622, -0.1376686102, 0.0022921325
+, REULER = 270D, 90D, 90D
+!
+!                            adams_view_name='PSMAR'
+MARKER/16
+, PART = 2
+!
+!                              adams_view_name='cm'
+MARKER/17
+, PART = 2
+, QP = -0.0805814622, -0.1376686102, 0.0022921325
+, REULER = 90D, 90D, 0D
+!
+!                          adams_view_name='MARKER_37'
+MARKER/37
+, PART = 2
+, QP = -0.0805814622, -0.1376686102, 0.0022921325
+, REULER = 270D, 90D, 90D
+!
+!------------------------------------ Part -------------------------------------
+!
+!                         adams_view_name='_17_9___1_2'
+PART/3
+, QG = 0, 0.001, -0.004
+, MASS = 0.1963117169
+, CM = 19
+, IP = 1.675243622E-04, 1.675243622E-04, 7.86252965E-06
+!
+!                            adams_view_name='PSMAR'
+MARKER/18
+, PART = 3
+!
+!                              adams_view_name='cm'
+MARKER/19
+, PART = 3
+, QP = -0.1720380837, -0.174420357, -0.0304487061
+, REULER = 90D, 90D, 0D
+!
+!                          adams_view_name='MARKER_48'
+MARKER/48
+, PART = 3
+, QP = -0.1720380837, -0.174420357, -0.0304487061
+, REULER = 270D, 90D, 90D
+!
+!                          adams_view_name='MARKER_51'
+MARKER/51
+, PART = 3
+, QP = -0.1720380837, -0.174420357, -0.0304487061
+, REULER = 270D, 90D, 90D
+!
+!                          adams_view_name='MARKER_52'
+MARKER/52
+, PART = 3
+, QP = -0.1720380837, -0.174420357, -0.0304487061
+, REULER = 270D, 90D, 90D
+!
+!------------------------------------ Part -------------------------------------
+!
+! adams_view_name='spur_gear_gb_GB___Spur_gear_2M_17T_20PA_15FW____S17A75H50L18_0N_'
+PART/4
+, MASS = 0.0720897534
+, CM = 21
+, IP = 1.35982814E-05, 8.150823578E-06, 8.150823578E-06
+!
+!                           adams_view_name='MARKER_4'
+MARKER/4
+, PART = 4
+, QP = -0.0805814622, -0.1376686102, 0.0022921325
+!
+!                            adams_view_name='PSMAR'
+MARKER/20
+, PART = 4
+!
+!                              adams_view_name='cm'
+MARKER/21
+, PART = 4
+, QP = -0.1208546692, -0.1376686102, 0.0022921325
+, REULER = 0D, 90D, 0D
+!
+!                          adams_view_name='MARKER_54'
+MARKER/54
+, PART = 4
+!
+!                            adams_view_name='SOLID3'
+GRAPHICS/3
+, EXTERNAL
+, RM = 54
+, FILE = gear_normal.xmt_txt
+, ELEMENT = SOLID3
+, FACETING_TOLERANCE = 300.0028
+!
+!------------------------------------ Part -------------------------------------
+!
+! adams_view_name='spur_gear_gb_GB___Spur_gear_2M_34T_20PA_15FW____S34A75H50L18_0N_'
+PART/5
+, QG = 0, 0.001, -0.004
+, MASS = 0.3872319
+, CM = 23
+, IP = 2.381042751E-04, 1.263127357E-04, 1.263127357E-04
+!
+!                            adams_view_name='PSMAR'
+MARKER/22
+, PART = 5
+!
+!                              adams_view_name='cm'
+MARKER/23
+, PART = 5
+, QP = -0.1208546692, -0.174420357, -0.0304487061
+, REULER = 0D, 90D, 0D
+!
+!                          adams_view_name='MARKER_50'
+MARKER/50
+, PART = 5
+, QP = -0.1720380837, -0.174420357, -0.0304487061
+, REULER = 270D, 90D, 90D
+!
+!                          adams_view_name='MARKER_55'
+MARKER/55
+, PART = 5
+!
+!                            adams_view_name='SOLID4'
+GRAPHICS/4
+, EXTERNAL
+, RM = 55
+, FILE = gear_normal.xmt_txt
+, ELEMENT = SOLID4
+, FACETING_TOLERANCE = 300.0028
+!
+!------------------------------------ Part -------------------------------------
+!
+!                            adams_view_name='DINGZI'
+PART/24
+, MASS = 9.280846819E-04
+, CM = 25
+, IP = 1.010117491E-06, 7.141871604E-07, 7.141871604E-07
+!
+!                           adams_view_name='MARKER_5'
+MARKER/5
+, PART = 24
+, QP = -0.026, -0.1376686102, 0.0022921325
+!
+!                           adams_view_name='MARKER_8'
+MARKER/8
+, PART = 24
+, QP = -0.026, -0.1376686102, 0.0022921325
+!
+!                          adams_view_name='MARKER_14'
+MARKER/14
+, PART = 24
+, QP = -0.0805814622, -0.1376686102, 0.0022921325
+, REULER = 270D, 90D, 90D
+!
+!                            adams_view_name='PSMAR'
+MARKER/24
+, PART = 24
+!
+!                              adams_view_name='cm'
+MARKER/25
+, PART = 24
+, QP = -0.026, -0.1376686102, 0.0022921325
+, REULER = 0D, 90D, 0D
+!
+!                          adams_view_name='MARKER_34'
+MARKER/34
+, PART = 24
+, QP = 0, -0.145787501, 0.0350629062
+, REULER = 270D, 90D, 90D
+!
+!------------------------------------ Part -------------------------------------
+!
+!                           adams_view_name='ZHUANZI'
+PART/33
+, MASS = 1.990230391E-04
+, CM = 27
+, IP = 6.083073161E-08, 6.083073161E-08, 1.2E-04
+!
+!                           adams_view_name='MARKER_7'
+MARKER/7
+, PART = 33
+, QP = -0.026, -0.1376686102, 0.0022921325
+!
+!                            adams_view_name='PSMAR'
+MARKER/26
+, PART = 33
+!
+!                              adams_view_name='cm'
+MARKER/27
+, PART = 33
+, QP = -0.026, -0.1376686102, 0.0022921325
+, REULER = 270D, 90D, 90D
+!
+!                          adams_view_name='MARKER_36'
+MARKER/36
+, PART = 33
+, QP = -0.0805814622, -0.1376686102, 0.0022921325
+, REULER = 270D, 90D, 90D
+!
+!------------------------------------ Part -------------------------------------
+!
+!                             adams_view_name='TAO'
+PART/34
+, MASS = 4.328049551E-04
+, CM = 29
+, IP = 1.349976362E-07, 1.349976362E-07, 7.494450603E-08
+!
+!                           adams_view_name='MARKER_6'
+MARKER/6
+, PART = 34
+, QP = -0.026, -0.1376686102, 0.0022921325
+!
+!                            adams_view_name='PSMAR'
+MARKER/28
+, PART = 34
+!
+!                              adams_view_name='cm'
+MARKER/29
+, PART = 34
+, QP = -0.026, -0.1376686102, 0.0022921325
+, REULER = 270D, 90D, 90D
+!
+!---------------------------------- CONTACTS -----------------------------------
+!
+!                          adams_view_name='CONTACT_1'
+CONTACT/1
+, TYPE = SOLID_TO_SOLID
+, IGEOM = 3
+, JGEOM = 4
+, IMPACT
+, STIFFNESS = 1.0E+08
+, DAMPING = 10000
+, DMAX = 1.0E-04
+, EXPONENT = 2.2
+!
+!------------------------------ DYNAMIC GRAPHICS -------------------------------
+!
+!                   adams_view_name='SFORCE_6_force_graphic_1'
+GRAPHICS/16
+, FORCE
+, ETYPE = SFORCE
+, EID = 6
+, EMARKER = 52
+!
+!-------------------------------- CONSTRAINTS ----------------------------------
+!
+!                           adams_view_name='JOINT_2'
+JOINT/2
+, FIXED
+, I = 3
+, J = 4
+!
+!                           adams_view_name='JOINT_3'
+JOINT/3
+, FIXED
+, I = 5
+, J = 6
+!
+!                           adams_view_name='JOINT_4'
+JOINT/4
+, FIXED
+, I = 7
+, J = 8
+!
+!                           adams_view_name='JOINT_6'
+JOINT/6
+, REVOLUTE
+, I = 11
+, J = 12
+!
+!                           adams_view_name='JOINT_7'
+!JOINT/7
+!, FIXED
+!, I = 13
+!, J = 14
+!
+!                           adams_view_name='JOINT_8'
+!JOINT/8
+!, FIXED
+!, I = 34
+!, J = 35
+!
+!                           adams_view_name='JOINT_9'
+JOINT/9
+, FIXED
+, I = 36
+, J = 37
+!
+!                           adams_view_name='JOINT_10'
+JOINT/10
+, REVOLUTE
+, I = 48
+, J = 49
+!
+!                           adams_view_name='JOINT_11'
+JOINT/11
+, FIXED
+, I = 50
+, J = 51
+!
+!                           adams_view_name='MOTION_1'
+MOTION/1
+, ROTATIONAL
+, VELOCITY
+, JOINT = 6
+, FUNCTION = VARVAL(16)
+!
+!----------------------------------- FORCES ------------------------------------
+!
+!                           adams_view_name='SFORCE_6'
+SFORCE/6
+, ROTATIONAL
+, I = 52
+, J = 53
+, ACTIONONLY
+, FUNCTION = STEP(time,0.4,0,0.4001,70)
+!
+!------------------------------ DATA STRUCTURES --------------------------------
+!
+!                             adams_view_name='MOTJ'
+VARIABLE/12
+, FUNCTION = JOINT(6,0,5,0)
+!
+!                        adams_view_name='JOINT_10_MEA_1'
+VARIABLE/13
+, FUNCTION = JOINT(10,0,8,0)
+!
+!                        adams_view_name='JOINT_6_MEA_1'
+VARIABLE/14
+, FUNCTION = JOINT(6,0,5,0)
+!
+!                       adams_view_name='Reaction_torque'
+VARIABLE/15
+, IC = 0
+, FUNCTION = varval(14)
+!
+!                            adams_view_name='OMEGA'
+VARIABLE/16
+, IC = 0
+, FUNCTION = 0
+!
+!                 adams_view_name='Controls_Plant_5.ctrl_pinput'
+PINPUT/1
+, VARIABLES = 16
+!
+!                 adams_view_name='Controls_Plant_6.ctrl_pinput'
+PINPUT/2
+, VARIABLES = 16
+!
+!                   adams_view_name='gear_normal.ctrl_pinput'
+PINPUT/3
+, VARIABLES = 16
+!
+!                adams_view_name='Controls_Plant_5.ctrl_poutput'
+POUTPUT/1
+, VARIABLES = 15
+!
+!                adams_view_name='Controls_Plant_6.ctrl_poutput'
+POUTPUT/2
+, VARIABLES = 15
+!
+!                   adams_view_name='gear_normal.ctrl_poutput'
+POUTPUT/3
+, VARIABLES = 15
+!
+!------------------------- GRAVITATIONAL ACCELERATION --------------------------
+!
+ACCGRAV/
+, JGRAV = -9.80665
+!
+!----------------------------- ANALYSIS SETTINGS -------------------------------
+!
+OUTPUT/
+, REQSAVE
+, GRSAVE
+!
+END

@@ -1,0 +1,424 @@
+Adams View model name: pmsm
+!
+!-------------------------------- SYSTEM UNITS ---------------------------------
+!
+UNITS/
+, FORCE = NEWTON
+, MASS = KILOGRAM
+, LENGTH = METER
+, TIME = SECOND
+!
+!----------------------------------- PARTS -------------------------------------
+!
+!----------------------------------- Ground ------------------------------------
+!
+!                            adams_view_name='ground'
+PART/1
+, GROUND
+!
+!                           adams_view_name='MARKER_8'
+MARKER/8
+, PART = 1
+, QP = -0.0805814622, -0.1376686102, 0.0022921325
+, REULER = 270D, 90D, 90D
+!
+!                          adams_view_name='MARKER_12'
+MARKER/12
+, PART = 1
+, QP = -0.1720380837, -0.174420357, -0.0304487061
+, REULER = 270D, 90D, 90D
+!
+!                          adams_view_name='MARKER_34'
+MARKER/34
+, PART = 1
+, QP = -0.1720380837, -0.174420357, -0.0304487061
+, REULER = 270D, 90D, 90D
+!
+!------------------------------------ Part -------------------------------------
+!
+!                          adams_view_name='_17_9___1'
+PART/2
+, MASS = 0.1963117169
+, CM = 16
+, IP = 1.675243622E-04, 1.675243622E-04, 7.86252965E-06
+!
+!                          adams_view_name='MARKER_11'
+MARKER/11
+, PART = 2
+, QP = -0.1720380837, -0.174420357, -0.0304487061
+, REULER = 270D, 90D, 90D
+!
+!                          adams_view_name='MARKER_14'
+MARKER/14
+, PART = 2
+, QP = -0.1720380837, -0.174420357, -0.0304487061
+, REULER = 270D, 90D, 90D
+!
+!                            adams_view_name='PSMAR'
+MARKER/15
+, PART = 2
+!
+!                              adams_view_name='cm'
+MARKER/16
+, PART = 2
+, QP = -0.1720380837, -0.174420357, -0.0304487061
+, REULER = 90D, 90D, 0D
+!
+!                          adams_view_name='MARKER_33'
+MARKER/33
+, PART = 2
+, QP = -0.1720380837, -0.174420357, -0.0304487061
+, REULER = 270D, 90D, 90D
+!
+!------------------------------------ Part -------------------------------------
+!
+!                         adams_view_name='_17_9___1_2'
+PART/3
+, MASS = 0.1963117169
+, CM = 18
+, IP = 1.675243622E-04, 1.675243622E-04, 7.86252965E-06
+!
+!                           adams_view_name='MARKER_1'
+MARKER/1
+, PART = 3
+, QP = -0.0805814622, -0.1376686102, 0.0022921325
+!
+!                           adams_view_name='MARKER_7'
+MARKER/7
+, PART = 3
+, QP = -0.0805814622, -0.1376686102, 0.0022921325
+, REULER = 270D, 90D, 90D
+!
+!                           adams_view_name='MARKER_9'
+MARKER/9
+, PART = 3
+, QP = -0.15, -0.05, 0
+!
+!                            adams_view_name='PSMAR'
+MARKER/17
+, PART = 3
+!
+!                              adams_view_name='cm'
+MARKER/18
+, PART = 3
+, QP = -0.0805814622, -0.1376686102, 0.0022921325
+, REULER = 270D, 90D, 90D
+!
+!------------------------------------ Part -------------------------------------
+!
+!                           adams_view_name='chilun1'
+PART/4
+, MASS = 0.0720897534
+, CM = 20
+, IP = 1.35982814E-05, 8.150823578E-06, 8.150823578E-06
+!
+!                           adams_view_name='MARKER_2'
+MARKER/2
+, PART = 4
+, QP = -0.0805814622, -0.1376686102, 0.0022921325
+!
+!                            adams_view_name='PSMAR'
+MARKER/19
+, PART = 4
+!
+!                              adams_view_name='cm'
+MARKER/20
+, PART = 4
+, QP = -0.1208546692, -0.1376686102, 0.0022921325
+!
+!                          adams_view_name='MARKER_35'
+MARKER/35
+, PART = 4
+!
+!                            adams_view_name='SOLID3'
+GRAPHICS/3
+, EXTERNAL
+, RM = 35
+, FILE = gear_breakage.xmt_txt
+, ELEMENT = SOLID3
+, FACETING_TOLERANCE = 300.0028
+!
+!------------------------------------ Part -------------------------------------
+!
+!                            adams_view_name='dingzi'
+PART/23
+, MASS = 0.946403739
+, CM = 22
+, IP = 0.0010300558, 7.28284188E-04, 7.28284188E-04
+!
+!                           adams_view_name='MARKER_3'
+MARKER/3
+, PART = 23
+, QP = -0.026, -0.1376686102, 0.0022921325
+!
+!                            adams_view_name='PSMAR'
+MARKER/21
+, PART = 23
+!
+!                              adams_view_name='cm'
+MARKER/22
+, PART = 23
+, QP = -0.026, -0.1376686102, 0.0022921325
+!
+!                          adams_view_name='MARKER_31'
+MARKER/31
+, PART = 23
+, QP = -0.026, -0.1376686102, 0.0022921325
+, REULER = 270D, 90D, 90D
+!
+!------------------------------------ Part -------------------------------------
+!
+!                           adams_view_name='zhuanzi'
+PART/32
+, MASS = 0.0260160835
+, CM = 24
+, IP = 7.951729623E-06, 7.951729623E-06, 1.2E-04
+!
+!                          adams_view_name='MARKER_10'
+MARKER/10
+, PART = 32
+, QP = -0.15, -0.05, 0
+!
+!                            adams_view_name='PSMAR'
+MARKER/23
+, PART = 32
+!
+!                              adams_view_name='cm'
+MARKER/24
+, PART = 32
+, QP = -0.026, -0.1376686102, 0.0022921325
+, REULER = 270D, 90D, 90D
+!
+!                          adams_view_name='MARKER_32'
+MARKER/32
+, PART = 32
+, QP = -0.026, -0.1376686102, 0.0022921325
+, REULER = 270D, 90D, 90D
+!
+!------------------------------------ Part -------------------------------------
+!
+!                             adams_view_name='tao'
+PART/33
+, MASS = 0.4413479026
+, CM = 26
+, IP = 1.376622955E-04, 1.376622955E-04, 7.642380281E-05
+!
+!                           adams_view_name='MARKER_4'
+MARKER/4
+, PART = 33
+, QP = -0.026, -0.1376686102, 0.0022921325
+!
+!                            adams_view_name='PSMAR'
+MARKER/25
+, PART = 33
+!
+!                              adams_view_name='cm'
+MARKER/26
+, PART = 33
+, QP = -0.026, -0.1376686102, 0.0022921325
+, REULER = 90D, 90D, 0D
+!
+!------------------------------------ Part -------------------------------------
+!
+!                        adams_view_name='PMSM_step_1_30'
+!PART/34
+!, MASS = 0.3308097064
+!, CM = 28
+!, IP = 3.349448278E-04, 2.420148677E-04, 2.420148677E-04
+!
+!                            adams_view_name='PSMAR'
+!MARKER/27
+!, PART = 34
+!
+!                              adams_view_name='cm'
+!MARKER/28
+!, PART = 34
+!, QP = -0.026, -0.1376686102, 0.0022921325
+!
+!------------------------------------ Part -------------------------------------
+!
+!                           adams_view_name='chilun2'
+PART/35
+, MASS = 0.3856745778
+, CM = 30
+, IP = 2.363608173E-04, 1.262821874E-04, 1.245414266E-04
+!
+!                          adams_view_name='MARKER_13'
+MARKER/13
+, PART = 35
+, QP = -0.1720380837, -0.174420357, -0.0304487061
+, REULER = 270D, 90D, 90D
+!
+!                            adams_view_name='PSMAR'
+MARKER/29
+, PART = 35
+!
+!                              adams_view_name='cm'
+MARKER/30
+, PART = 35
+, QP = -0.1208546692, -0.1745457708, -0.0303995885
+, REULER = 180D, 21.38747661D, 180D
+!
+!                          adams_view_name='MARKER_36'
+MARKER/36
+, PART = 35
+!
+!                           adams_view_name='SOLID34'
+GRAPHICS/34
+, EXTERNAL
+, RM = 36
+, FILE = gear_breakage.xmt_txt
+, ELEMENT = SOLID34
+, FACETING_TOLERANCE = 300.0028
+!
+!---------------------------------- CONTACTS -----------------------------------
+!
+!                          adams_view_name='CONTACT_1'
+CONTACT/1
+, TYPE = SOLID_TO_SOLID
+, IGEOM = 3
+, JGEOM = 34
+, IMPACT
+, STIFFNESS = 1.0E+08
+, DAMPING = 10000
+, DMAX = 1.0E-04
+, EXPONENT = 2.2
+!
+!------------------------------ DYNAMIC GRAPHICS -------------------------------
+!
+!                   adams_view_name='SFORCE_1_force_graphic_1'
+GRAPHICS/39
+, FORCE
+, ETYPE = SFORCE
+, EID = 1
+, EMARKER = 33
+!
+!-------------------------------- CONSTRAINTS ----------------------------------
+!
+!                           adams_view_name='JOINT_1'
+JOINT/1
+, FIXED
+, I = 1
+, J = 2
+!
+!                           adams_view_name='JOINT_2'
+JOINT/2
+, FIXED
+, I = 3
+, J = 4
+!
+!                           adams_view_name='JOINT_4'
+JOINT/4
+, REVOLUTE
+, I = 7
+, J = 8
+!
+!                           adams_view_name='JOINT_5'
+JOINT/5
+, FIXED
+, I = 9
+, J = 10
+!
+!                           adams_view_name='JOINT_6'
+JOINT/6
+, REVOLUTE
+, I = 11
+, J = 12
+!
+!                           adams_view_name='JOINT_7'
+JOINT/7
+, FIXED
+, I = 13
+, J = 14
+!
+!                           adams_view_name='JOINT_8'
+JOINT/8
+, FIXED
+, I = 31
+, J = 32
+!
+!                           adams_view_name='MOTION_1'
+MOTION/1
+, ROTATIONAL
+, VELOCITY
+, JOINT = 4
+, FUNCTION = VARVAL(2)
+!
+!----------------------------------- FORCES ------------------------------------
+!
+!                           adams_view_name='SFORCE_1'
+SFORCE/1
+, ROTATIONAL
+, I = 33
+, J = 34
+, ACTIONONLY
+, FUNCTION = STEP(time,0.4,0,0.4001,70)
+!
+!------------------------------ DATA STRUCTURES --------------------------------
+!
+!                        adams_view_name='JOINT_4_MEA_1'
+VARIABLE/1
+, FUNCTION = JOINT(4,0,8,0)
+!
+!                            adams_view_name='omega'
+VARIABLE/2
+, IC = 0
+, FUNCTION = 0
+!
+!                       adams_view_name='Reaction_torque'
+VARIABLE/3
+, IC = 0
+, FUNCTION = varval(1)
+!
+!           adams_view_name='Controls_Plant_canquechilun.ctrl_pinput'
+PINPUT/1
+, VARIABLES = 2
+!
+!           adams_view_name='Controls_Plant_canquechilun1.ctrl_pinput'
+PINPUT/2
+, VARIABLES = 2
+!
+!        adams_view_name='Controls_Plant_canquechilun_70liju.ctrl_pinput'
+PINPUT/3
+, VARIABLES = 2
+!
+!                 adams_view_name='Controls_Plant_1.ctrl_pinput'
+PINPUT/4
+, VARIABLES = 2
+!
+!                  adams_view_name='gear_breakage.ctrl_pinput'
+PINPUT/5
+, VARIABLES = 2
+!
+!           adams_view_name='Controls_Plant_canquechilun.ctrl_poutput'
+POUTPUT/1
+, VARIABLES = 3
+!
+!          adams_view_name='Controls_Plant_canquechilun1.ctrl_poutput'
+POUTPUT/2
+, VARIABLES = 3
+!
+!       adams_view_name='Controls_Plant_canquechilun_70liju.ctrl_poutput'
+POUTPUT/3
+, VARIABLES = 3
+!
+!                adams_view_name='Controls_Plant_1.ctrl_poutput'
+POUTPUT/4
+, VARIABLES = 3
+!
+!                  adams_view_name='gear_breakage.ctrl_poutput'
+POUTPUT/5
+, VARIABLES = 3
+!
+!------------------------- GRAVITATIONAL ACCELERATION --------------------------
+!
+ACCGRAV/
+, JGRAV = -9.80665
+!
+!----------------------------- ANALYSIS SETTINGS -------------------------------
+!
+OUTPUT/
+, REQSAVE
+, GRSAVE
+!
+END

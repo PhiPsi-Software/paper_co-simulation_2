@@ -1,0 +1,1 @@
+Files for the paper 'Research on Co-Simulation Strategy across Electromagnetic, Circuit, and Mechanical Domains for Permanent Magnet Synchronous Motor'.
